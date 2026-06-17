@@ -1,0 +1,13 @@
+# Semantic Classification Engine — dependencies
+# Install with:  pip install -r requirements.txt
+#
+# NOTE: PyTorch (torch) is a large package (~2 GB with CUDA or ~200 MB CPU-only).
+# For a CPU-only install use the line below instead of the plain "torch" entry:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+pandas>=1.5.0
+openpyxl>=3.1.0
+transformers>=4.30.0
+torch>=2.0.0
+matplotlib>=3.6.0
+openai>=1.0.0
